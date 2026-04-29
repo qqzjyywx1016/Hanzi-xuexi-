@@ -1,0 +1,367 @@
+[
+  {
+    "id": "hanzi-001",
+    "word": "一",
+    "pinyin": "yī",
+    "level": 1,
+    "desc": "像一根平平的小木棍",
+    "paths": {
+      "audio": "assets/audio/characters/u4e00.mp3",
+      "image": "assets/images/cards/u4e00.png"
+    },
+    "isLocked": false,
+    "writer": {
+      "character": "一",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E4%B8%80.json",
+      "strictOrder": true,
+      "autoAnimate": true,
+      "strokeLocalPath": "assets/stroke-data/u4e00.json"
+    }
+  },
+  {
+    "id": "hanzi-002",
+    "word": "二",
+    "pinyin": "èr",
+    "level": 1,
+    "desc": "像上下排好的两根小木棍",
+    "paths": {
+      "audio": "assets/audio/characters/u4e8c.mp3",
+      "image": "assets/images/cards/u4e8c.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "二",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E4%BA%8C.json",
+      "strictOrder": true,
+      "autoAnimate": true,
+      "strokeLocalPath": "assets/stroke-data/u4e8c.json"
+    }
+  },
+  {
+    "id": "hanzi-003",
+    "word": "三",
+    "pinyin": "sān",
+    "level": 1,
+    "desc": "像三根整齐排队的小木棍",
+    "paths": {
+      "audio": "assets/audio/characters/u4e09.mp3",
+      "image": "assets/images/cards/u4e09.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "三",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E4%B8%89.json",
+      "strictOrder": true,
+      "autoAnimate": true,
+      "strokeLocalPath": "assets/stroke-data/u4e09.json"
+    }
+  },
+  {
+    "id": "hanzi-004",
+    "word": "四",
+    "pinyin": "sì",
+    "level": 1,
+    "desc": "像一个方框里关着两条腿",
+    "paths": {
+      "audio": "assets/audio/characters/u56db.mp3",
+      "image": "assets/images/cards/u56db.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "四",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E5%9B%9B.json",
+      "strictOrder": true,
+      "autoAnimate": true,
+      "strokeLocalPath": "assets/stroke-data/u56db.json"
+    }
+  },
+  {
+    "id": "hanzi-005",
+    "word": "五",
+    "pinyin": "wǔ",
+    "level": 1,
+    "desc": "像一个人张开手臂和腿",
+    "paths": {
+      "audio": "assets/audio/characters/u4e94.mp3",
+      "image": "assets/images/cards/u4e94.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "五",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E4%BA%94.json",
+      "strictOrder": true,
+      "autoAnimate": true,
+      "strokeLocalPath": "assets/stroke-data/u4e94.json"
+    }
+  },
+  {
+    "id": "hanzi-006",
+    "word": "六",
+    "pinyin": "liù",
+    "level": 1,
+    "desc": "像一个人站在屋檐下",
+    "paths": {
+      "audio": "assets/audio/characters/u516d.mp3",
+      "image": "assets/images/cards/u516d.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "六",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E5%85%AD.json",
+      "strictOrder": true,
+      "autoAnimate": true
+    }
+  },
+  {
+    "id": "hanzi-007",
+    "word": "七",
+    "pinyin": "qī",
+    "level": 1,
+    "desc": "像一把弯弯的镰刀",
+    "paths": {
+      "audio": "assets/audio/characters/u4e03.mp3",
+      "image": "assets/images/cards/u4e03.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "七",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E4%B8%83.json",
+      "strictOrder": true,
+      "autoAnimate": true
+    }
+  },
+  {
+    "id": "hanzi-008",
+    "word": "八",
+    "pinyin": "bā",
+    "level": 1,
+    "desc": "像两条分开的腿",
+    "paths": {
+      "audio": "assets/audio/characters/u516b.mp3",
+      "image": "assets/images/cards/u516b.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "八",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E5%85%AB.json",
+      "strictOrder": true,
+      "autoAnimate": true
+    }
+  },
+  {
+    "id": "hanzi-009",
+    "word": "九",
+    "pinyin": "jiǔ",
+    "level": 1,
+    "desc": "像一个弯腰的人",
+    "paths": {
+      "audio": "assets/audio/characters/u4e5d.mp3",
+      "image": "assets/images/cards/u4e5d.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "九",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E4%B9%9D.json",
+      "strictOrder": true,
+      "autoAnimate": true
+    }
+  },
+  {
+    "id": "hanzi-010",
+    "word": "十",
+    "pinyin": "shí",
+    "level": 1,
+    "desc": "像一个十字路口",
+    "paths": {
+      "audio": "assets/audio/characters/u5341.mp3",
+      "image": "assets/images/cards/u5341.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "十",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E5%8D%81.json",
+      "strictOrder": true,
+      "autoAnimate": true
+    }
+  },
+  {
+    "id": "hanzi-011",
+    "word": "百",
+    "pinyin": "bǎi",
+    "level": 2,
+    "desc": "上面一横下面一个白",
+    "paths": {
+      "audio": "assets/audio/characters/u767e.mp3",
+      "image": "assets/images/cards/u767e.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "百",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E7%99%BE.json",
+      "strictOrder": true,
+      "autoAnimate": true
+    }
+  },
+  {
+    "id": "hanzi-012",
+    "word": "千",
+    "pinyin": "qiān",
+    "level": 2,
+    "desc": "像一个人甩开步子走路",
+    "paths": {
+      "audio": "assets/audio/characters/u5343.mp3",
+      "image": "assets/images/cards/u5343.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "千",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E5%8D%83.json",
+      "strictOrder": true,
+      "autoAnimate": true
+    }
+  },
+  {
+    "id": "hanzi-013",
+    "word": "万",
+    "pinyin": "wàn",
+    "level": 2,
+    "desc": "像一把弯刀",
+    "paths": {
+      "audio": "assets/audio/characters/u4e07.mp3",
+      "image": "assets/images/cards/u4e07.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "万",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E4%B8%87.json",
+      "strictOrder": true,
+      "autoAnimate": true
+    }
+  },
+  {
+    "id": "hanzi-014",
+    "word": "零",
+    "pinyin": "líng",
+    "level": 2,
+    "desc": "表示没有",
+    "paths": {
+      "audio": "assets/audio/characters/u96f6.mp3",
+      "image": "assets/images/cards/u96f6.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "零",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E9%9B%B6.json",
+      "strictOrder": true,
+      "autoAnimate": true
+    }
+  },
+  {
+    "id": "hanzi-015",
+    "word": "两",
+    "pinyin": "liǎng",
+    "level": 2,
+    "desc": "像两个人并排站着",
+    "paths": {
+      "audio": "assets/audio/characters/u4e24.mp3",
+      "image": "assets/images/cards/u4e24.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "两",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E4%B8%A4.json",
+      "strictOrder": true,
+      "autoAnimate": true
+    }
+  },
+  {
+    "id": "hanzi-016",
+    "word": "天",
+    "pinyin": "tiān",
+    "level": 1,
+    "desc": "抬头看到的大幕布",
+    "paths": {
+      "audio": "assets/audio/characters/u5929.mp3",
+      "image": "assets/images/cards/u5929.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "天",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E5%A4%A9.json",
+      "strictOrder": true,
+      "autoAnimate": true
+    }
+  },
+  {
+    "id": "hanzi-017",
+    "word": "地",
+    "pinyin": "dì",
+    "level": 1,
+    "desc": "脚下踩着的泥土",
+    "paths": {
+      "audio": "assets/audio/characters/u5730.mp3",
+      "image": "assets/images/cards/u5730.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "地",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E5%9C%B0.json",
+      "strictOrder": true,
+      "autoAnimate": true
+    }
+  },
+  {
+    "id": "hanzi-018",
+    "word": "日",
+    "pinyin": "rì",
+    "level": 1,
+    "desc": "像一个圆圆的火球",
+    "paths": {
+      "audio": "assets/audio/characters/u65e5.mp3",
+      "image": "assets/images/cards/u65e5.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "日",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E6%97%A5.json",
+      "strictOrder": true,
+      "autoAnimate": true
+    }
+  },
+  {
+    "id": "hanzi-019",
+    "word": "月",
+    "pinyin": "yuè",
+    "level": 1,
+    "desc": "像弯弯的香蕉",
+    "paths": {
+      "audio": "assets/audio/characters/u6708.mp3",
+      "image": "assets/images/cards/u6708.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "月",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E6%9C%88.json",
+      "strictOrder": true,
+      "autoAnimate": true
+    }
+  },
+  {
+    "id": "hanzi-020",
+    "word": "星",
+    "pinyin": "xīng",
+    "level": 2,
+    "desc": "天上闪闪发光的小点",
+    "paths": {
+      "audio": "assets/audio/characters/u661f.mp3",
+      "image": "assets/images/cards/u661f.png"
+    },
+    "isLocked": true,
+    "writer": {
+      "character": "星",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E6%98%9F.json",
+      "strictOrder": true,
+      "autoAnimate": true
+    }
+  }
+]

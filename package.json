@@ -1,0 +1,12 @@
+{
+  "name": "hanzi-learning-miniprogram",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "preview:local": "node local-preview/server.js"
+  },
+  "dependencies": {
+    "hanzi-writer": "^3.7.2",
+    "hanzi-writer-miniprogram": "^1.1.0"
+  }
+}

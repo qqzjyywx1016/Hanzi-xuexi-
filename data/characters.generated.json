@@ -1,0 +1,74 @@
+{
+  "generatedAt": "2026-04-22T11:09:35.200417+00:00",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-15%",
+  "pitch": "+0Hz",
+  "imageMode": "card",
+  "characters": [
+    {
+      "char": "一",
+      "pinyin": "yī",
+      "meaning": "",
+      "association": "像一根平平的小木棍",
+      "audio": "assets/audio/characters/u4e00.mp3",
+      "cardAudio": "assets/audio/cards/u4e00.mp3",
+      "image": "assets/images/cards/u4e00.png",
+      "cardImage": "assets/images/cards/u4e00.png",
+      "illustrationImage": "",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E4%B8%80.json",
+      "strokeLocalPath": "assets/stroke-data/u4e00.json"
+    },
+    {
+      "char": "二",
+      "pinyin": "èr",
+      "meaning": "",
+      "association": "像上下排好的两根小木棍",
+      "audio": "assets/audio/characters/u4e8c.mp3",
+      "cardAudio": "assets/audio/cards/u4e8c.mp3",
+      "image": "assets/images/cards/u4e8c.png",
+      "cardImage": "assets/images/cards/u4e8c.png",
+      "illustrationImage": "",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E4%BA%8C.json",
+      "strokeLocalPath": "assets/stroke-data/u4e8c.json"
+    },
+    {
+      "char": "三",
+      "pinyin": "sān",
+      "meaning": "",
+      "association": "像三根整齐排队的小木棍",
+      "audio": "assets/audio/characters/u4e09.mp3",
+      "cardAudio": "assets/audio/cards/u4e09.mp3",
+      "image": "assets/images/cards/u4e09.png",
+      "cardImage": "assets/images/cards/u4e09.png",
+      "illustrationImage": "",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E4%B8%89.json",
+      "strokeLocalPath": "assets/stroke-data/u4e09.json"
+    },
+    {
+      "char": "四",
+      "pinyin": "sì",
+      "meaning": "",
+      "association": "像一个方框里关着两条腿",
+      "audio": "assets/audio/characters/u56db.mp3",
+      "cardAudio": "assets/audio/cards/u56db.mp3",
+      "image": "assets/images/cards/u56db.png",
+      "cardImage": "assets/images/cards/u56db.png",
+      "illustrationImage": "",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E5%9B%9B.json",
+      "strokeLocalPath": "assets/stroke-data/u56db.json"
+    },
+    {
+      "char": "五",
+      "pinyin": "wǔ",
+      "meaning": "",
+      "association": "像一个人张开手臂和腿",
+      "audio": "assets/audio/characters/u4e94.mp3",
+      "cardAudio": "assets/audio/cards/u4e94.mp3",
+      "image": "assets/images/cards/u4e94.png",
+      "cardImage": "assets/images/cards/u4e94.png",
+      "illustrationImage": "",
+      "strokeDataUrl": "https://cdn.jsdelivr.net/npm/hanzi-writer-data@latest/%E4%BA%94.json",
+      "strokeLocalPath": "assets/stroke-data/u4e94.json"
+    }
+  ]
+}

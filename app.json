@@ -1,0 +1,18 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/learn/learn",
+    "pages/write/write"
+  ],
+  "window": {
+    "navigationStyle": "custom",
+    "navigationBarTitleText": "汉字学习",
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#FDF5E6",
+    "backgroundColor": "#FDF5E6",
+    "backgroundTextStyle": "dark"
+  },
+  "style": "v2",
+  "lazyCodeLoading": "requiredComponents",
+  "usingComponents": {}
+}

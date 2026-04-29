@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>汉字学习本地预览</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar-card">
+        <div class="brand-block">
+          <p class="eyebrow">Windows 本地预览</p>
+          <h1>汉字学习</h1>
+          <p class="subtitle">先在浏览器里看效果，再迁回微信小程序。</p>
+        </div>
+
+        <section class="progress-card">
+          <div>
+            <p class="meta-label">当前积分</p>
+            <p class="points-value" id="pointsValue">0</p>
+          </div>
+          <button class="ghost-button" id="resetProgressButton">重置进度</button>
+        </section>
+
+        <section>
+          <div class="section-header">
+            <h2>字卡列表</h2>
+            <p id="unlockSummary">已解锁 0 / 0</p>
+          </div>
+          <div class="character-list" id="characterList"></div>
+        </section>
+      </aside>
+
+      <main class="main-panel">
+        <section class="learn-panel card-panel">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">认一认</p>
+              <h2>学习页预览</h2>
+            </div>
+            <button class="primary-button" id="goToWriteButton">跟我写</button>
+          </div>
+
+          <div class="learn-grid">
+            <div class="character-showcase">
+              <p class="pinyin-text" id="currentPinyin">-</p>
+              <button class="character-button" id="playAudioButton" type="button">字</button>
+              <p class="desc-text" id="currentDesc">-</p>
+            </div>
+
+            <div class="image-card">
+              <div class="image-placeholder" id="imagePlaceholder">等待载入图片</div>
+              <img id="characterImage" class="character-image hidden" alt="汉字联想图" />
+              <audio id="characterAudio" preload="none"></audio>
+            </div>
+          </div>
+        </section>
+
+        <section class="write-panel card-panel">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">写一写</p>
+              <h2>笔顺练习预览</h2>
+            </div>
+            <div class="button-group">
+              <button class="secondary-button" id="demoButton">演示笔顺</button>
+              <button class="secondary-button" id="quizButton">开始跟写</button>
+            </div>
+          </div>
+
+          <p class="status-text" id="writerStatus">正在准备笔顺练习...</p>
+          <div class="writer-shell">
+            <div id="writerRoot" class="writer-root"></div>
+          </div>
+          <div class="celebration-banner hidden" id="celebrationBanner">太棒了，你把这个字写对啦！</div>
+        </section>
+      </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/hanzi-writer@3.7/dist/hanzi-writer.min.js"></script>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
