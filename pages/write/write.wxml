@@ -1,0 +1,52 @@
+<view class="write-page">
+  <view class="top-bar">
+    <button class="back-button" bindtap="goBack">← 返回</button>
+
+    <view class="title-group">
+      <text class="title-pinyin">{{currentCharacter ? currentCharacter.pinyin : '跟我写'}}</text>
+      <text class="title-word">{{currentCharacter ? currentCharacter.word : ''}}</text>
+    </view>
+  </view>
+
+  <view wx:if="{{currentCharacter}}" class="content-shell">
+    <view class="status-card">
+      <text class="status-text">{{statusText}}</text>
+    </view>
+
+    <view class="writer-card">
+      <view class="writer-frame" catchtouchmove="handleCanvasTouchMove">
+        <!-- hanzi-writer-view 内部使用 Canvas 渲染；外层 catchtouchmove 用来拦截手势冒泡，避免书写时触发页面滚动。 -->
+        <hanzi-writer-view id="hz-writer" class="writer-view" width="320" height="320" />
+      </view>
+    </view>
+
+    <view wx:if="{{loadError}}" class="error-card">
+      <text class="error-text">{{loadError}}</text>
+    </view>
+
+    <view class="control-row">
+      <button class="control-button demo-button" bindtap="handleReplayTap" disabled="{{!!loadError}}">
+        📺 演示笔顺
+      </button>
+      <button class="control-button reset-button" bindtap="handleResetTap" disabled="{{!!loadError}}">
+        🔄 重新书写
+      </button>
+    </view>
+  </view>
+
+  <view wx:else class="empty-state">正在准备书写练习...</view>
+
+  <view wx:if="{{showCelebration}}" class="celebration-mask">
+    <view class="celebration-card">
+      <text class="celebration-title">{{celebrationTitle}}</text>
+      <text class="celebration-subtitle">{{celebrationSubtitle}}</text>
+
+      <view class="confetti-row">
+        <text class="confetti confetti-one">🎉</text>
+        <text class="confetti confetti-two">✨</text>
+        <text class="confetti confetti-three">🌟</text>
+        <text class="confetti confetti-four">🎊</text>
+      </view>
+    </view>
+  </view>
+</view>

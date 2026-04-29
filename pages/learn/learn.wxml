@@ -1,0 +1,32 @@
+<view class="learn-page">
+  <view wx:if="{{currentCharacter}}" class="content-shell">
+    <view class="pinyin-pill">{{currentCharacter.pinyin}}</view>
+
+    <view class="hint-text">轻轻点一下汉字，再听一遍吧</view>
+
+    <view class="character-stage">
+      <view class="character-touch-area" bindtap="handleCharacterTap">
+        <text class="character-text {{isAnimating ? 'is-animating' : ''}}">
+          {{currentCharacter.word}}
+        </text>
+      </view>
+    </view>
+
+    <view class="image-card">
+      <image
+        class="association-image"
+        src="{{currentCharacter.paths.image}}"
+        mode="aspectFit"
+      />
+    </view>
+
+    <view class="association-card">
+      <text class="association-title">图像联想</text>
+      <text class="association-desc">{{currentCharacter.desc}}</text>
+    </view>
+
+    <button class="write-button" bindtap="goToWritePage">👉 跟我写</button>
+  </view>
+
+  <view wx:else class="empty-state">正在准备今天要认识的汉字...</view>
+</view>
